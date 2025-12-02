@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header>
+        <div id="user-display"></div> 
+        <h1>🛍️ MyShop</h1>
+        <nav>
+            <a href="index1.html">Home</a>
+            <a href="product1.html">Mobiles</a>
+            <a href="sports.html">Laptops</a>
+            <a hres="watches.html">Watches</a>
+            <a href="cart1.html">🛒Cart</a>
+            <a href="login.html">LOGIN</a>
+        </nav>
+    </header>
+    <section class="cart-container">
+    <h2>Your Shopping Cart</h2>
+    <div id="cart-items"></div>
+    <h3 id="total">Total: $0.00</h3>
+    <button id="checkout-btn">Checkout</button>
+  </section>
+   <script src="script1.js"></script>
+   <script>
+        let user = localStorage.getItem("loginuser");
+        if (user) {
+            document.getElementById("user-display").innerText = "welcome, " + user;
+        }
+    </script>
+</body>
+</html>

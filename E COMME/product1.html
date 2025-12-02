@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header>
+         <div id="user-display"></div> 
+        <h1>🛍️ MyShop</h1>
+        <nav>
+            <a href="index1.html">Home</a>
+            <a href="product1.html">Mobiles</a>
+            <a href="laptop.html">Laptops</a>
+            <a href="watches.html">Watches</a>
+            <a href="cart1.html">🛒Cart</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTrMkjSMbaWofvIJqyMibRKTXXRz6coJ9ewA&s" alt="product1">
+            <h3>IPHONE 17 PRO</h3>
+            <p>$1299</p>
+            <button onclick="addToCart('IPHONE 17 PRO',1299)">Add to cart</button>
+        </div>
+         <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCNVpAJWHZMKSAL2kf_KFEqQgjZcfo1XY2YA&s" alt="product2">
+            <h3>SAMSUNG S25 ULTRA</h3>
+            <p>$1299</p>
+            <button onclick="addToCart('SAMSUNG S25 ULTRA',1299)">Add to cart</button>
+        </div>
+        <div class="product">
+            <img src="https://cdn1.smartprix.com/rx-ikeJnS5bt-w1200-h1200/keJnS5bt.webp" alt="product3">
+            <h3>OPPO SMART PRIX</h3>
+            <p>$300</p>
+            <button onclick="addToCart('OPPO SMART PRIX',300)">Add to cart</button>
+        </div>
+    </section>
+
+    <script src="script1.js"></script>
+<script>
+        let user = localStorage.getItem("loginuser");
+        if (user) {
+            document.getElementById("user-display").innerText = "welcome, " + user;
+        }
+    </script>
+     
+
+   
+
+</body>
+</html>

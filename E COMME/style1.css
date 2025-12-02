@@ -1,0 +1,132 @@
+body{
+    border: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(178, 242, 243);
+}
+header{
+    background-color: rgba(7, 3, 3, 0.699);
+    color: rgba(141, 16, 148, 0.565);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: rgba(179, 18, 37, 0.534);
+    margin: 0px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+
+.main{
+    background-color: rgb(107, 22, 160);
+    color: rgba(25, 185, 196, 0.627);
+    padding: 50px;
+    text-align: center;
+}
+
+.btn{
+    display: inline-block;
+    background-color: rgb(127, 249, 255);
+    color: rgb(226, 43, 43);
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.product img{
+    width: 140px;
+    height: 140px;
+    border-radius: 5px;
+}
+
+.products{
+    background-color: rgba(214, 152, 36, 0.764);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 30px;
+  
+}
+.product{
+    text-align: center;
+    background-color: rgba(208, 244, 171, 0.699);
+   width: 200px;
+   padding: 20px;
+}
+
+
+.cart-container{
+    text-align: center;
+    background-color: rgba(125, 6, 229, 0.76);
+    align-items: center;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    background-color: rgba(111, 77, 149, 0.784);
+    color: rgba(14, 137, 244, 0.747);
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.highlights{
+    background:rgba(102, 47, 64, 0.818);
+    padding: 40px;
+    margin: 60px auto;
+    width: 80%;
+    text-align: center;
+
+}
+.highlights h2{
+    font-size:28px;
+    margin-bottom:20px;
+}
+.highlights ul{
+    list-style: none;
+}
+.highlights ul {
+    font-size: 18px;
+    padding:8px 0;
+}
+.cart-container{
+    text-align: center;
+    background-color: rgb(240, 4, 177);
+    align-items: center;
+    padding: 2px;
+}
+#user-display{
+    position:absolute;
+        right:20px;
+        top:20px;
+        font-weight: bold;
+}

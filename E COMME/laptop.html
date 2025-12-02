@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+    <link rel="stylesheet"  href="style1.css">
+</head>
+<body>
+    <header>
+        <div id="user-display"></div> 
+        <h1>🛍️ MyShop</h1>
+        <nav>
+            <a href="index1.html">Home</a>
+            <a href="product1.html">mobiles</a>
+            <a href="watches.html">Watches</a>
+            <a href="laptop.html">Laptops</a>
+            <a href="cart1.html">🛒Cart</a>
+            <a href="login.html">LOGIN</a>
+
+           
+            
+
+            
+        </nav>
+    </header>
+    <section class="products">
+        <h2>Our Products</h2>
+        <div class="product-list">
+            <div class="product-item">
+                <h3>MACBOOK AIR </h3>  
+                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-air-og-202503?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1739216814915" height="200" width="200" alt="Product 1">
+                <p>Price: $1099</p>
+                <button onclick="addToCart('MACBOOK AIR', 1099)">Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <h3>HP VICTUS GAMING LAPTOP</h3>
+                <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202107/21C1_Victus_Calhoun_16_80W_LCD.jpg?size=690:388" height="200" width="200" alt="Product 2">
+                <p>Price: $1049</p>
+                <button onclick="addToCart('HP VICTUS GAMING LAPTOP', 1049)">Add to Cart</button>
+                
+            </div>
+            <div class="product-item">
+                <h3>ASUS VIVOBOOK 16</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQKxY7WU1zpfQZ7F-2cyMKNRxLeiqC4ixwxg&s" height="200" width="200" alt="Product 3">
+                <p>Price: $890</p>
+                <button onclick="addToCart('ASUS VIVOBOOK 16', 890)">Add to Cart</button>
+            </div>
+              
+             
+              
+    </section>
+    <script src="script1.js"></script>
+    <script>
+        let user = localStorage.getItem("loginuser");
+        if (user) {
+            document.getElementById("user-display").innerText = "welcome, " + user;
+        }
+    </script>
+</body>
+</html>
